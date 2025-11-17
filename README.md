@@ -51,6 +51,35 @@ You will:
 - **Netlify**: Great for static sites, good CI/CD
 - **GitHub Pages**: Free, integrated with GitHub
 
+## Deployment Process
+
+### Backend Deployment (Render)
+
+1. **Create a new Web Service on Render.**
+2. **Connect your GitHub repository.**
+3. **Configure the build and start commands:**
+   - **Build Command:** `npm install`
+   - **Start Command:** `npm start`
+4. **Add your environment variables:**
+   - `MONGO_URI`: Your MongoDB connection string.
+   - `JWT_SECRET`: Your JWT secret key.
+5. **Deploy the service.**
+6. **Get the URL of your deployed backend.**
+   https://deployment-and-devops-essentials-32hs.onrender.com
+
+### Frontend Deployment (Vercel)
+
+1. **Create a new Project on Vercel.**
+2. **Connect your GitHub repository.**
+3. **Configure the build and output settings:**
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. **Add your environment variables:**
+   - `VITE_API_URL`: https://deployment-and-devops-essentials-32hs.onrender.com
+5. **Deploy the project.**
+6. **Get the URL of your deployed frontend.**
+   https://deployment-and-devops-lovat.vercel.app/
+
 ## CI/CD Pipeline
 
 The assignment includes templates for setting up GitHub Actions workflows:
